@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "description": "Nghiên cứu cấu trúc thư mục chuẩn của Express.js",
+    "status": "done",
+    "createdAt": "2026-06-16T08:30:00.000Z",
+    "updatedAt": "2026-06-16T10:15:00.000Z"
+  },
+  {
+    "id": 2,
+    "description": "Viết API GET và POST đầu tiên kết hợp với TypeScript",
+    "status": "done",
+    "createdAt": "2026-06-16T14:00:00.000Z",
+    "updatedAt": "2026-06-17T09:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "description": "Tái cấu trúc (Refactor) tách logic sang tầng Services",
+    "status": "in-progress",
+    "createdAt": "2026-06-17T11:00:00.000Z",
+    "updatedAt": "2026-06-17T11:30:00.000Z"
+  },
+  {
+    "id": 4,
+    "description": "Viết API PUT để cập nhật trạng thái công việc",
+    "status": "todo",
+    "createdAt": "2026-06-17T14:00:00.000Z",
+    "updatedAt": "2026-06-17T14:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "description": "Tìm hiểu cách bắt lỗi (Error Handling) tập trung trong Express",
+    "status": "todo",
+    "createdAt": "2026-06-17T14:15:00.000Z",
+    "updatedAt": "2026-06-17T14:15:00.000Z"
+  },
+  {
+    "id": 6,
+    "description": "thinking about the life...",
+    "status": "todo",
+    "createdAt": "2026-06-17T07:30:35.300Z",
+    "updatedAt": "2026-06-17T07:30:35.300Z"
+  }
+]
